@@ -1,0 +1,6 @@
+{
+  "name": "Focus & Tasks",
+  "description": "An elegant productivity tracker featuring a Pomodoro focus timer with dynamic breathing guides, interactive task checklists, and automated local session stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
